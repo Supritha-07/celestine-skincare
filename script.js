@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/orders";
+const API_URL = "https://celestine-skincare.onrender.com/api/orders";
 
 const products = [
     {
