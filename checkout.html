@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELESTINE | Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">CELESTINE<span>✦</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#about">About</a>
+    </nav>
+    <a href="cart.html" class="cart-link">
+        Bag (<span id="cart-count">0</span>)
+    </a>
+</header>
+
+<section class="cart-section">
+    <div class="section-heading">
+        <p class="eyebrow">ALMOST THERE</p>
+        <h2>Checkout</h2>
+        <p>Enter your delivery details.</p>
+    </div>
+
+    <h3 class="total">
+        Order Total: ₹<span id="total">0</span>
+    </h3>
+
+    <form id="checkout-form">
+        <h3>Delivery Details</h3>
+
+        <input
+            type="text"
+            id="customer"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Phone Number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+
+        <textarea
+            id="address"
+            placeholder="Complete Delivery Address"
+            required
+        ></textarea>
+
+        <button type="submit" class="shop-btn">
+            Place Order
+        </button>
+    </form>
+</section>
+
+<footer>
+    <h2>CELESTINE ✦</h2>
+    <p>Your Skin. Your Celestial Glow.</p>
+    <p>© 2026 Celestine Skincare. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
